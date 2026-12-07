@@ -224,6 +224,10 @@ layout: default
         <p>When a customer taps Buy it now, the calendar opens first. Shopify runs our checkout rule on express checkouts like Shop Pay and PayPal too.</p>
       </div>
       <div>
+        <h3>Can customers skip the date with a link straight to checkout?</h3>
+        <p>Not once enforcement is on. A link like a cart permalink opens checkout without going through your cart, but our checkout rule runs in checkout itself. That checkout stops with “Please choose a delivery date before checking out.” Your customer goes back to the cart and picks a date.</p>
+      </div>
+      <div>
         <h3>Where does the date show on the order?</h3>
         <p>In three places on the Shopify order: under Additional details (<code>delivery_date 2026-10-31</code>), as a Delivery date metafield that other apps can read, and as a tag (<code>Delivery: 2026-10-31</code>) you can filter your orders by. Customers see it on the thank-you and order status pages once you add our blocks (Shopify Basic and up). They also see it in the confirmation email after you paste in a snippet once.</p>
       </div>
@@ -245,7 +249,7 @@ layout: default
       </div>
       <div>
         <h3>Will it change my theme code?</h3>
-        <p>No. DateLock is a theme app embed you switch on in the theme editor. It doesn’t edit your theme code, and when you uninstall, Shopify removes the embed from your theme.</p>
+        <p>No. DateLock is a theme app embed you switch on in the theme editor. It doesn’t edit your theme code, and when you uninstall, Shopify removes the embed from your theme. The optional snippets for the confirmation email and packing slips are different: you paste them into Shopify’s templates yourself, and they stay until you delete them. They print nothing on orders without a date.</p>
       </div>
       <div>
         <h3>What does it cost?</h3>
