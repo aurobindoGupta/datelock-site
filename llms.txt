@@ -19,5 +19,5 @@
 - [How to add a delivery date picker to Shopify](https://getdatelock.com/add-delivery-date-shopify/)
 - [Delivery dates for Shopify bakeries](https://getdatelock.com/bakery/)
 - [Delivery dates for Shopify florists](https://getdatelock.com/florist/)
-- [Shopify holiday closures and blackout dates](https://getdatelock.com/holiday-closures/)
+- [Shopify holiday closures without vacation mode](https://getdatelock.com/holiday-closures/)
 - [Shopify blackout dates: block delivery days](https://getdatelock.com/shopify-blackout-dates/)

@@ -1,6 +1,6 @@
 ---
 layout: guide
-title: Shopify Holiday Closures and Blackout Dates
+title: Shopify Holiday Closures Without Vacation Mode
 heading: Closed over Christmas and New Year? Keep taking orders.
 description: A different take on Shopify vacation mode. Block the days you're closed over Christmas and New Year, and customers can still order for after you reopen.
 lead: Block the days you're closed. Customers can still order now for any day after you reopen, and with enforcement on, checkout won't accept a day you've blocked.
@@ -22,7 +22,7 @@ In DateLock, open **Delivery rules**. Under **Blackout dates**, choose **Block a
   <figcaption>Delivery rules in DateLock, on our test store.</figcaption>
 </figure>
 
-On your store, the calendar greys out those days so customers can't pick them. Every other day stays open.
+On your store, the calendar greys out those days so customers can't pick them. Every other day stays open. For single days, weekly closed days and how checkout handles them, see [Blackout dates on Shopify]({{ '/shopify-blackout-dates/' | relative_url }}).
 
 ## Give yourself a run-up
 
@@ -30,6 +30,8 @@ The weeks before a holiday are busy. Two rules help:
 
 - **Lead time** is how many days' notice you need. Raise it for the busy weeks so nobody can order for tomorrow when you're already full. Lower it again in January.
 - **Cutoff time** is when ordering for the earliest day stops. After your daily cutoff, the earliest day a customer can pick moves back by one.
+
+Lead time counts the days you're closed, so orders placed while you're away can be for your first day back. If you need that day to get ready, block it too.
 
 ## Checkout checks the date too
 
