@@ -4,7 +4,7 @@ title: Delivery Dates for Shopify Bakeries
 heading: Delivery dates for Shopify bakeries
 description: Set how much notice your bakery needs, stop orders for the next day after your cutoff, block the days you're closed, and see each day's orders.
 lead: Customers choose the day they want their order. You decide how much notice you need, when ordering for the earliest day stops, and which days you're closed.
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-07
 ---
 
 ## Start from the Bakery preset
@@ -26,7 +26,7 @@ Rules apply to your whole store, not to each product. If some items are ready th
 
 ## Days you're closed
 
-Add each day you're closed under **Blackout dates**. There's no weekly repeat, so if you're closed every Sunday, add each Sunday. Closing over Christmas and New Year? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}).
+Closed every Sunday? Tick it under **Closed days** and the calendar keeps it closed every week. For one-off days, like a holiday, add them under **Blackout dates**, one day or a whole range at a time. Closing over Christmas and New Year? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}).
 
 ## When a day is full
 
@@ -34,7 +34,7 @@ DateLock doesn't limit how many orders you take for a day. When a day is full, a
 
 ## Checkout checks the date
 
-Once you turn on enforcement, checkout stops and asks for another date when the date is missing, in the past, a blackout date, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too. Your cutoff time works in the calendar.
+Once you turn on enforcement, checkout stops and asks for another date when the date is missing, in the past, a blackout date, a day you're closed every week, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too. Your cutoff time works in the calendar.
 
 ## Plan each day's baking
 
@@ -47,7 +47,7 @@ Each dated order is tagged with its day, like `Delivery: 2026-12-01`. Filter you
 
 ## Phone orders
 
-Staff can take an order by phone as a draft order and set its delivery date there. Once draft-order dates are on, the order gets its date and tag like a website order, and your lead time and blackout dates apply at checkout. See [draft orders in the setup guide]({{ '/setup-guide/#8-optional-dates-on-draft-orders' | relative_url }}).
+Staff can take an order by phone as a draft order and set its delivery date there. Once draft-order dates are on, the order gets its date and tag like a website order, and your lead time, closed days and blackout dates apply at checkout. See [draft orders in the setup guide]({{ '/setup-guide/#8-optional-dates-on-draft-orders' | relative_url }}).
 
 ## What it doesn't cover
 

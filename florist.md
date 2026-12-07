@@ -4,7 +4,7 @@ title: Delivery Dates for Shopify Florists
 heading: Delivery dates for Shopify florists
 description: Offer same-day flower delivery until your cutoff, block the days you don't deliver, and give phone orders a delivery date and tag too.
 lead: Customers choose the day their flowers arrive. You set your same-day cutoff, block the days you don't deliver, and plan for the busy weeks.
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-07
 ---
 
 ## Same-day delivery until your cutoff
@@ -20,7 +20,7 @@ With those settings, a customer ordering before noon can choose today. From noon
 
 ## Days you don't deliver
 
-Add each day you don't deliver under **Blackout dates**. There's no weekly repeat, so if you don't deliver on Sundays, add each Sunday. Closing over Christmas and New Year? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}).
+Don't deliver on Sundays? Tick it under **Closed days** and the calendar keeps it closed every week. For one-off days, add them under **Blackout dates**, one day or a whole range at a time. Closing over Christmas and New Year? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}).
 
 ## Valentine's Day and Mother's Day
 
@@ -30,7 +30,7 @@ DateLock doesn't limit how many orders you take for a day. When a day is full, a
 
 ## Checkout checks the date
 
-Once you turn on enforcement, checkout stops and asks for another date when the date is missing, in the past, a blackout date, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too. Your cutoff time works in the calendar.
+Once you turn on enforcement, checkout stops and asks for another date when the date is missing, in the past, a blackout date, a day you don't deliver every week, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too. Your cutoff time works in the calendar.
 
 ## Phone orders
 

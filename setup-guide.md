@@ -4,7 +4,7 @@ title: How to Set Up DateLock on Shopify
 heading: Set up DateLock, step by step
 description: Set up DateLock on Shopify. Turn on the calendar, set your delivery rules, require a date at checkout, and show the date in emails and on orders.
 lead: Steps 1 to 5 get you collecting delivery dates. Steps 6 to 9 are optional, and each one works on its own.
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-07
 ---
 
 ## 1. Install DateLock
@@ -31,13 +31,14 @@ If the button doesn't open the editor, do it by hand. Click **Online Store** in 
 
 Open **Delivery rules**, under DateLock in your admin sidebar. A new store starts with no rules, and the page says **No delivery rules yet**.
 
-- **Preset.** Pick Bakery, Florist or Meal-kit and click **Apply preset** to fill in starting values. This replaces your current cutoff, lead time and blackout dates, and you can change any of them before you save.
+- **Preset.** Pick Bakery, Florist or Meal-kit and click **Apply preset** to fill in starting values. This replaces your current cutoff, lead time, closed days and blackout dates, and you can change any of them before you save.
   - Bakery: order 1 day ahead, cutoff 14:00.
   - Florist: same day, cutoff 12:00.
   - Meal-kit: 2 days ahead, cutoff 12:00.
 - **Cutoff time.** The time each day, in 24-hour store time, when ordering for the earliest day stops. After it, the earliest delivery day moves one day later. Leave it blank for no cutoff.
 - **Lead time.** The fewest days' notice you need, from 0 (today is allowed) up to 365.
-- **Blackout dates.** Days you can't deliver. Choose a date and click **Add date**. There's no weekly repeat, so add each day. Dates that have passed move to their own list, and **Remove past dates** clears them.
+- **Closed days.** Tick the days you're closed every week, like Sunday. Customers can't choose them. You can't close all seven.
+- **Blackout dates.** Other days you can't deliver, like a holiday. Choose **Block individual dates** and click **Add date** for one day, or **Block a date range**, pick **From** and **To**, and click **Add range**. Days in a row show as one range. Dates that have passed move to their own list, and **Remove past dates** clears them. You can have up to 366 blackout dates.
 
 Click **Save rules** at the top right when you're done.
 
@@ -67,7 +68,8 @@ Enforcement adds a Shopify checkout rule. Checkout stops, with a message telling
 
 - missing,
 - in the past,
-- a blackout date, or
+- a blackout date,
+- a day you're closed every week, or
 - inside your lead time.
 
 Shopify runs the rule on express checkouts like Shop Pay and PayPal too.
@@ -146,7 +148,7 @@ Orders your staff create as draft orders skip your storefront, so they never see
 5. Click the card's pin icon so it shows on every draft.
 6. Set the draft's **Delivery date** field and save the draft. Within a few seconds the card shows **Ready for checkout**. If the draft has no Delivery date field, the card offers to add it.
 
-Your lead time and blackout dates apply to these orders at checkout, and drafts with a date count toward your monthly orders.
+Your lead time, closed days and blackout dates apply to these orders at checkout, and drafts with a date count toward your monthly orders.
 
 <figure class="shot">
   <img src="{{ '/assets/setup-draft-card.jpg' | relative_url }}" alt="A Shopify draft order with the Delivery date metafield and the DateLock delivery date card showing No delivery date" width="770" height="345" loading="lazy" tabindex="0">

@@ -4,7 +4,7 @@ title: How to Add a Delivery Date Picker to Shopify
 heading: How to add a delivery date to your Shopify store
 description: Let customers choose a delivery date before checkout, require one at checkout, and keep the date on every Shopify order. Three steps with DateLock.
 lead: Add a delivery date picker app. With DateLock, you turn on the calendar, set the days you deliver, and turn on the checkout rule. Each order then carries its date.
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-07
 ---
 
 ## What your customers see
@@ -24,7 +24,7 @@ When a customer clicks **Check out**, a calendar asks for a delivery date before
 
 ## Make the date required
 
-Enforcement is what makes the date required. With it on, checkout stops and asks for another date when the date is missing, in the past, a blackout date, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too.
+Enforcement is what makes the date required. With it on, checkout stops and asks for another date when the date is missing, in the past, a blackout date, a day you're closed every week, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too.
 
 ## A delivery date is not a delivery estimate
 

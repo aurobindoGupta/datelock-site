@@ -4,7 +4,7 @@ title: Shopify Holiday Closures and Blackout Dates
 heading: Closed over Christmas and New Year? Keep taking orders.
 description: A different take on Shopify vacation mode. Block the days you're closed over Christmas and New Year, and customers can still order for after you reopen.
 lead: Block the days you're closed. Customers can still order now for any day after you reopen, and with enforcement on, checkout won't accept a day you've blocked.
-last_modified_at: 2026-11-19
+last_modified_at: 2026-12-07
 ---
 
 ## Vacation mode vs. blocking the days
@@ -13,9 +13,9 @@ Looking for a vacation or holiday mode? If you pause or close your store while y
 
 DateLock keeps your store open and blocks only the days you can't deliver. A customer shopping on 27 December can still order for 4 January.
 
-## Block each day you're closed
+## Block the days you're closed
 
-In DateLock, open **Delivery rules**. Under **Blackout dates**, add each day you're closed with **Add date**, then click **Save rules**. Say you're shut from 24 December to 2 January: add each of those days.
+In DateLock, open **Delivery rules**. Under **Blackout dates**, choose **Block a date range**, pick the first and last day you're closed under **From** and **To**, click **Add range**, then click **Save rules**. Say you're shut from 24 December to 2 January: that's one range. For a single day, choose **Block individual dates** and click **Add date**.
 
 <figure class="shot">
   <img src="{{ '/assets/shot-rules.jpg' | relative_url }}" alt="DateLock's Delivery rules page with a cutoff time, a lead time of 2 days and one blackout date" width="950" height="624" loading="lazy" tabindex="0">
@@ -33,11 +33,11 @@ The weeks before a holiday are busy. Two rules help:
 
 ## Checkout checks the date too
 
-Once you turn on enforcement in the app, checkout checks the date against your blackout dates and lead time. A day you've blocked, a day that has already passed, or a day inside your lead time is refused, and the customer is asked to choose another date. A checkout with no date at all is stopped as well.
+Once you turn on enforcement in the app, checkout checks the date against your blackout dates, closed days and lead time. A day you've blocked, a day that has already passed, or a day inside your lead time is refused, and the customer is asked to choose another date. A checkout with no date at all is stopped as well.
 
 ## Phone orders over the holidays
 
-Staff can add the delivery date to a draft order in Shopify admin. Once draft-order dates are on in DateLock, your lead time and blackout dates apply to those orders at checkout too.
+Staff can add the delivery date to a draft order in Shopify admin. Once draft-order dates are on in DateLock, your lead time, closed days and blackout dates apply to those orders at checkout too.
 
 ## When you're back
 
