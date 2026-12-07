@@ -70,7 +70,7 @@ If the rule can't run, the checkout goes through, so you might miss a date but n
 
 ## Where the date ends up
 
-Each dated order carries the date in three places in your Shopify admin: a **Delivery date** field, `delivery_date` under Additional details, and a tag like `Delivery: 2026-12-01`. Filter your orders by the tag to see what's due on a day.
+Each dated order carries the date in three places in your Shopify admin: a **Delivery date** field, `delivery_date` under Additional details, and a tag like `Delivery: 2026-12-01`. Filter your orders by the tag to see what's due on a day. To print the date on your packing slips, see [the delivery date on packing slips]({{ '/shopify-packing-slip-delivery-date/' | relative_url }}).
 
 <figure class="shot">
   <img src="{{ '/assets/setup-order-date.jpg' | relative_url }}" alt="A Shopify order showing Delivery date Dec 1, 2026 under Metafields, delivery_date 2026-12-01 under Additional details, and the tag Delivery: 2026-12-01" width="1094" height="191" loading="lazy" tabindex="0">

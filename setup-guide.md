@@ -182,6 +182,10 @@ While enforcement is on, an order that comes in without a date is tagged `DateLo
   <figcaption>The same date in three places on the order.</figcaption>
 </figure>
 
+## Print the date on packing slips
+
+Add one snippet to your packing slip template, and the date prints under your store name. See [the delivery date on packing slips]({{ '/shopify-packing-slip-delivery-date/' | relative_url }}).
+
 ## Your plan and monthly count
 
 The DateLock home page shows **This month's delivery-date orders**. It counts every order with a delivery date, whether a customer chose it or your staff entered it on a draft order. Free covers 50 a month with every feature, and Pro has no limit ([see pricing]({{ '/#pricing' | relative_url }})).

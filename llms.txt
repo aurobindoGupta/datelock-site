@@ -22,3 +22,4 @@
 - [Shopify holiday closures without vacation mode](https://getdatelock.com/holiday-closures/)
 - [Shopify blackout dates: block delivery days](https://getdatelock.com/shopify-blackout-dates/)
 - [Shopify estimated delivery date vs a delivery date picker](https://getdatelock.com/shopify-estimated-delivery-date/)
+- [Add the delivery date to Shopify packing slips](https://getdatelock.com/shopify-packing-slip-delivery-date/)
