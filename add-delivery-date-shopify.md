@@ -27,6 +27,7 @@ Check the limits before you start:
 - It only works on a cart page (your-store.com/cart), not in a cart drawer or pop-up cart, and not on vintage themes.
 - Nothing makes the date required, so customers can check out without one.
 - Buy it now buttons skip the cart and go straight to checkout, so those customers never see the field.
+- Links that go straight to checkout skip the cart too, like a [cart permalink](https://help.shopify.com/en/manual/checkout-settings/cart-permalink) you share by email or chat.
 - The sample code blocks weekends and today, and allows dates up to two months ahead. Any other rule, like a holiday or a daily cutoff, means changing the code.
 
 ## A date field in checkout (Shopify Plus)
@@ -65,6 +66,8 @@ Setup takes three steps:
 ## Make the date required
 
 Enforcement is what makes the date required. It adds DateLock's checkout rule. With it on, checkout stops and asks for another date when the date is missing, in the past, a blackout date, a day you're closed every week, or inside your lead time. Shopify runs the rule on express checkouts like Shop Pay and PayPal too.
+
+The rule runs in checkout, so it also stops customers who never saw the calendar. On our test store on 7 December 2026, a cart permalink with no date opened checkout with "Please choose a delivery date before checking out." Going back to the cart, choosing a date and checking out again cleared the message.
 
 If the rule can't run, the checkout goes through, so you might miss a date but never a sale. The order is tagged `DateLock: missing-date` so you know which one to follow up. This relies on Shopify's "Block checkout if app experiences a problem" setting staying off, which is the default.
 

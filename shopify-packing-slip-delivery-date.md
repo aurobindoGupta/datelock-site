@@ -56,12 +56,14 @@ In the template editor, click **Preview** and pick an order that has a delivery 
 
 Each dated order has a tag like `Delivery: 2026-12-24`. On your **Orders** page, filter by that tag, select the orders, then click **Print → Print packing slips**.
 
+DateLock adds the tag when the order comes in. If you add or change an order's delivery date later, update its tag too, so the order shows up on the right day.
+
 ## Which date it prints
 
 The snippet reads the order's **Delivery date** under Metafields. If an order only has the date under **Additional details**, it prints that one. See [where to find the date on an order]({{ '/setup-guide/#where-to-find-the-date-on-an-order' | relative_url }}).
 
 ## Good to know
 
-Shopify's list of packing slip variables doesn't include the order fields the snippet reads. We tested it on our test store on 7 December 2026, so after you save, preview an order to check the date shows.
+Shopify's list of packing slip variables doesn't include the order fields the snippet reads. We tested it on our test store on 7 December 2026, in the template preview and in the PDF Shopify makes when you print, for one order and for a day's orders at once. After you save, preview an order to check the date shows.
 
 The date can also go in the [order confirmation email]({{ '/setup-guide/#7-optional-add-the-date-to-the-order-confirmation-email' | relative_url }}) and on the Thank-you and Order status pages ([step 6]({{ '/setup-guide/#6-optional-show-the-date-on-the-thank-you-and-order-status-pages' | relative_url }})).
