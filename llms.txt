@@ -1,0 +1,22 @@
+# DateLock: Delivery Date Picker for Shopify
+
+> DateLock is a Shopify app. Customers pick a delivery date on the store before checkout, checkout won't finish without a valid date, and the date is saved on the Shopify order.
+
+- Install: https://apps.shopify.com/datelock
+- Made for bakeries, florists, meal kits and any store that delivers on a set day.
+- The date lands on the order three ways: Additional details (`delivery_date 2026-10-31`), a Delivery date metafield other apps can read, and a tag (`Delivery: 2026-10-31`).
+- Once enforcement is on, a Shopify checkout rule stops any checkout with a missing date, a past date, a blackout date, a weekly closed day, or a date inside the lead time. Shopify runs the rule on Buy it now and express checkouts like Shop Pay and PayPal too.
+- Delivery rules: daily cutoff time, lead time (0 to 365 days), days closed every week, blackout dates as single days or ranges, and Bakery, Florist and Meal-kit presets.
+- Staff can add a delivery date to draft orders (phone orders).
+- The calendar and checkout message follow the customer's language: English, Spanish, French, German, Dutch, Italian, Norwegian (Bokmål). Other languages get English.
+- Fails open: if the checkout rule can't run, the checkout goes through and the order is tagged `DateLock: missing-date`. This relies on Shopify's "Block checkout if app experiences a problem" setting staying off, which is the default.
+- Not covered: Point of Sale sales, subscription renewals and orders created by other apps (Shopify doesn't run checkout rules on these). No pickup locations or time slots.
+- Pricing: Free for 50 dated orders a month with every feature. Pro is $14.99 a month or $149 a year for unlimited dated orders. Billed through Shopify.
+
+## Guides
+
+- [How to set up DateLock](https://getdatelock.com/setup-guide/)
+- [How to add a delivery date picker to Shopify](https://getdatelock.com/add-delivery-date-shopify/)
+- [Delivery dates for Shopify bakeries](https://getdatelock.com/bakery/)
+- [Delivery dates for Shopify florists](https://getdatelock.com/florist/)
+- [Shopify holiday closures and blackout dates](https://getdatelock.com/holiday-closures/)
