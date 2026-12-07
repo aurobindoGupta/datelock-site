@@ -18,8 +18,8 @@ DateLock keeps your store open and blocks only the days you can't deliver. A cus
 In DateLock, open **Delivery rules**. Under **Blackout dates**, choose **Block a date range**, pick the first and last day you're closed under **From** and **To**, click **Add range**, then click **Save rules**. Say you're shut from 24 December to 2 January: that's one range. For a single day, choose **Block individual dates** and click **Add date**.
 
 <figure class="shot">
-  <img src="{{ '/assets/shot-rules.jpg' | relative_url }}" alt="DateLock's Delivery rules page with a cutoff time, a lead time of 2 days and one blackout date" width="950" height="624" loading="lazy" tabindex="0">
-  <figcaption>Delivery rules in DateLock, on our test store.</figcaption>
+  <img src="{{ '/assets/rules-closed-blackout.jpg' | relative_url }}" alt="DateLock's Delivery rules page with Sunday ticked under Closed days, blackout dates from 24 December 2026 to 2 January 2027 shown as one range, and past dates in their own list" width="987" height="691" loading="lazy" tabindex="0">
+  <figcaption>Delivery rules in DateLock, on our test store: 24 December to 2 January blocked as one range.</figcaption>
 </figure>
 
 On your store, the calendar greys out those days so customers can't pick them. Every other day stays open. For single days, weekly closed days and how checkout handles them, see [Blackout dates on Shopify]({{ '/shopify-blackout-dates/' | relative_url }}).

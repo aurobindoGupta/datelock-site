@@ -43,8 +43,8 @@ Open **Delivery rules**, under DateLock in your admin sidebar. A new store start
 Click **Save rules** at the top right when you're done.
 
 <figure class="shot">
-  <img src="{{ '/assets/setup-rules.jpg' | relative_url }}" alt="DateLock's Delivery rules page with a 14:00 cutoff, a lead time of 2 days, one upcoming blackout date and four past ones" width="975" height="550" loading="lazy" tabindex="0">
-  <figcaption>Delivery rules. Past blackout dates sit in their own list.</figcaption>
+  <img src="{{ '/assets/rules-closed-blackout.jpg' | relative_url }}" alt="DateLock's Delivery rules page with Sunday ticked under Closed days, blackout dates from 24 December 2026 to 2 January 2027 shown as one range, and past dates in their own list" width="987" height="691" loading="lazy" tabindex="0">
+  <figcaption>Closed days and blackout dates. Days in a row show as one range, and past dates sit in their own list.</figcaption>
 </figure>
 
 Closing over the holidays? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}). More on blocking days: [Blackout dates]({{ '/shopify-blackout-dates/' | relative_url }}).

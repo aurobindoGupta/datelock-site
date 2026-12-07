@@ -36,6 +36,11 @@ In DateLock, open **Delivery rules**:
 
 Then click **Save rules**.
 
+<figure class="shot">
+  <img src="{{ '/assets/rules-closed-blackout.jpg' | relative_url }}" alt="DateLock's Delivery rules page with Sunday ticked under Closed days, blackout dates from 24 December 2026 to 2 January 2027 shown as one range, and past dates in their own list" width="987" height="691" loading="lazy" tabindex="0">
+  <figcaption>Closed days and blackout dates in DateLock, on our test store.</figcaption>
+</figure>
+
 Days in a row show as one range, like `2026-12-24 – 2027-01-02 (10 days)`. Click it to see each day and remove one. You can have up to 366 blackout dates, and each day of a range counts as one. Days that have passed move to their own list. Click **Remove past dates**, then **Save rules**, to clear them.
 
 Blackout dates and closed days apply to every product in your store.
