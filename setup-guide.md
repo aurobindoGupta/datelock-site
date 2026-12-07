@@ -47,7 +47,7 @@ Click **Save rules** at the top right when you're done.
   <figcaption>Delivery rules. Past blackout dates sit in their own list.</figcaption>
 </figure>
 
-Closing over the holidays? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}).
+Closing over the holidays? See [Holiday closures]({{ '/holiday-closures/' | relative_url }}). More on blocking days: [Blackout dates]({{ '/shopify-blackout-dates/' | relative_url }}).
 
 ## 4. Check the calendar on your store
 
