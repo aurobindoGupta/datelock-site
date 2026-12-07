@@ -350,6 +350,12 @@ h3 { font-size: 1.1875rem; font-weight: 680; line-height: 1.25; }
 .guide-body { font-size: 1.0625rem; line-height: 1.65; }
 .guide-body h2 { font-size: 1.5rem; font-stretch: 85%; font-weight: 740; line-height: 1.2; margin: 40px 0 12px; }
 .guide-body p, .guide-body ul, .guide-body ol { margin: 0 0 16px; }
+.guide-body table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.45; margin: 0 0 20px; display: block; overflow-x: auto; }
+.guide-body th, .guide-body td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.guide-body th { font-weight: 700; background: var(--tint); }
+.guide-body td:first-child { font-weight: 680; }
+@media (max-width: 520px) { .guide-body table { font-size: 0.875rem; } .guide-body th, .guide-body td { padding: 8px 6px; } }
+@media (max-width: 360px) { .guide-body th, .guide-body td { padding: 8px 3px; } }
 .guide-body ul, .guide-body ol { padding-left: 1.3em; }
 .guide-body li + li { margin-top: 8px; }
 .guide-body strong { font-weight: 680; }
