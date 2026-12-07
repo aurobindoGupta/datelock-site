@@ -81,7 +81,7 @@ You can also show the date to the customer on the Thank-you and Order status pag
 
 ## A delivery date is not a delivery estimate
 
-Shopify's **Delivery estimates** setting shows Shopify's own predicted arrival dates. DateLock's date is the day your customer chose. If both show at checkout, they can disagree, so check that setting too ([step 9]({{ '/setup-guide/#9-recommended-avoid-two-different-delivery-promises' | relative_url }})).
+Shopify's **Delivery estimates** setting shows Shopify's own predicted arrival dates. DateLock's date is the day your customer chose. If both show at checkout, they can disagree, so check that setting too ([step 9]({{ '/setup-guide/#9-recommended-avoid-two-different-delivery-promises' | relative_url }})). More on the difference: [estimated delivery date vs date picker]({{ '/shopify-estimated-delivery-date/' | relative_url }}).
 
 ## What it doesn't cover
 

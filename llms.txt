@@ -21,3 +21,4 @@
 - [Delivery dates for Shopify florists](https://getdatelock.com/florist/)
 - [Shopify holiday closures without vacation mode](https://getdatelock.com/holiday-closures/)
 - [Shopify blackout dates: block delivery days](https://getdatelock.com/shopify-blackout-dates/)
+- [Shopify estimated delivery date vs a delivery date picker](https://getdatelock.com/shopify-estimated-delivery-date/)

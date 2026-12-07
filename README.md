@@ -19,6 +19,7 @@ independently of the app, with no cold start.
 | `terms-of-use.md` | Terms of Use |
 | `data-processing-agreement.md` | Merchant Data Processing Agreement (GDPR Art. 28) |
 | `holiday-closures.md` | Guide: closing for the holidays with blackout dates |
+| `shopify-estimated-delivery-date.md` | Guide: Shopify's estimated delivery dates (Automated/Manual/Off) vs a picker; avoid two dates |
 | `shopify-blackout-dates.md` | Guide: blackout dates, ranges and closed days; what Shopify has; checkout refusal; lead time counts closed days |
 | `add-delivery-date-shopify.md` | Guide: short answer to "how to add a delivery date in Shopify", links into the setup guide |
 | `bakery.md` | Guide: DateLock for bakeries (Bakery preset, notice, closed days, daily tag) |
